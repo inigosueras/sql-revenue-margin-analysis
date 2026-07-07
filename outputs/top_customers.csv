@@ -1,0 +1,11 @@
+customer_name,customer_segment,country,total_revenue,gross_profit,gross_margin_pct,avg_discount_pct
+"Zurich Industrial AG",Enterprise,Switzerland,53376.1,29276.1,54.85,7.5
+"Vaud Medical Supplies",Enterprise,Switzerland,52280.8,29940.8,57.27,3.75
+"Alpine Pharma Group",Enterprise,Switzerland,43462.8,23702.8,54.54,4.25
+"Catalonia Business Supply",Mid-Market,Spain,42442.75,24442.75,57.59,11.5
+"Milano Tech Components",Enterprise,Italy,42205.95,20705.95,49.06,14.0
+"Rhone Distribution",Mid-Market,France,40190.55,21130.55,52.58,15.0
+"Leman Retail Partners",Mid-Market,Switzerland,39585.0,22965.0,58.01,10.33
+"Swiss Precision Tools",Enterprise,Switzerland,33019.4,18319.4,55.48,5.67
+"Helvetic Food Services",Mid-Market,Switzerland,30144.4,18584.4,61.65,5.67
+"North Italy Retailers",Mid-Market,Italy,27013.7,13883.7,51.4,16.33

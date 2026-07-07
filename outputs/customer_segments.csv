@@ -1,0 +1,13 @@
+customer_name,customer_segment,country,total_revenue,gross_profit,gross_margin_pct,avg_discount_pct,profitability_segment,recommended_action
+"Zurich Industrial AG",Enterprise,Switzerland,53376.1,29276.1,54.85,7.5,"High Revenue / High Margin","Protect and prioritize as strategic account"
+"Vaud Medical Supplies",Enterprise,Switzerland,52280.8,29940.8,57.27,3.75,"High Revenue / High Margin","Protect and prioritize as strategic account"
+"Alpine Pharma Group",Enterprise,Switzerland,43462.8,23702.8,54.54,4.25,"High Revenue / Low Margin","Review pricing and discount conditions"
+"Catalonia Business Supply",Mid-Market,Spain,42442.75,24442.75,57.59,11.5,"High Revenue / High Margin","Protect and prioritize as strategic account"
+"Milano Tech Components",Enterprise,Italy,42205.95,20705.95,49.06,14.0,"High Revenue / Low Margin","Review pricing and discount conditions"
+"Rhone Distribution",Mid-Market,France,40190.55,21130.55,52.58,15.0,"High Revenue / Low Margin","Review pricing and discount conditions"
+"Leman Retail Partners",Mid-Market,Switzerland,39585.0,22965.0,58.01,10.33,"High Revenue / High Margin","Protect and prioritize as strategic account"
+"Swiss Precision Tools",Enterprise,Switzerland,33019.4,18319.4,55.48,5.67,"Low Revenue / High Margin","Explore upsell potential"
+"Helvetic Food Services",Mid-Market,Switzerland,30144.4,18584.4,61.65,5.67,"Low Revenue / High Margin","Explore upsell potential"
+"North Italy Retailers",Mid-Market,Italy,27013.7,13883.7,51.4,16.33,"Low Revenue / Low Margin","Monitor profitability before investing more sales effort"
+"Barcelona Hospitality Group",SMB,Spain,15818.4,7818.4,49.43,21.0,"Low Revenue / Low Margin","Monitor profitability before investing more sales effort"
+"Lyon Office Solutions",SMB,France,12604.0,7004.0,55.57,11.5,"Low Revenue / High Margin","Explore upsell potential"

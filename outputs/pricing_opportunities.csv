@@ -1,0 +1,11 @@
+product_name,category,theoretical_revenue_at_list_price,actual_net_revenue,pricing_leakage,leakage_pct,avg_discount_pct
+"Sales Reporting License",Software,61230.0,50058.45,11171.55,18.25,18.25
+"Commercial Dashboard Template","BI Product",51060.0,44192.2,6867.8,13.45,13.5
+"CRM Automation Pack",Software,57300.0,50826.0,6474.0,11.3,11.0
+"Premium Analytics Suite",Software,84600.0,80383.5,4216.5,4.98,5.0
+"Data Integration Connector",Technology,37825.0,33637.55,4187.45,11.07,10.75
+"Pricing Benchmark Report","BI Product",36695.0,32759.0,3936.0,10.73,11.0
+"Revenue Optimization Module",Software,54750.0,50822.6,3927.4,7.17,7.2
+"Enterprise Support Plan",Service,39025.0,36191.75,2833.25,7.26,7.0
+"CRM Training Session",Service,18720.0,16078.4,2641.6,14.11,13.33
+"Implementation Package",Service,39520.0,37194.4,2325.6,5.88,5.75

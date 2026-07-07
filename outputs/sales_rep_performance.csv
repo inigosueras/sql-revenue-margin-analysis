@@ -1,0 +1,7 @@
+sales_rep_name,team,total_revenue,gross_profit,gross_margin_pct,avg_discount_pct,performance_segment
+"Sophie Martin","Mid-Market Sales",91865.8,52905.8,57.59,6.57,"High performer"
+"Marc Keller","Enterprise Sales",86395.5,47595.5,55.09,6.71,"High performer"
+"Claire Dubois","Enterprise Sales",73607.2,42287.2,57.45,4.86,"High performer"
+"Luca Romano","Southern Europe Sales",69219.65,34589.65,49.97,15.0,"Needs commercial review"
+"Carlos Vidal","Southern Europe Sales",58261.15,32261.15,55.37,14.67,"Profitable but needs volume growth"
+"Julien Moreau","France Sales",52794.55,28134.55,53.29,13.83,"Needs commercial review"
